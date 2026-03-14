@@ -1,1 +1,1 @@
-Welcome to the synek wiki!
+Synek is a coaching and training management platform designed to connect athletes and coaches. The architecture is built to provide real-time updates, secure data boundaries based on user roles, and seamless integrations with third-party fitness platforms like Strava.
